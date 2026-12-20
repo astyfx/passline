@@ -1,0 +1,1 @@
+import{Jt as e,Qt as t}from"./index-C3O3Np3y.js";var n=t(e(),1);function r(e){return Array.isArray(e)||e===null?!1:typeof e==`object`&&e.type!==n.Fragment}export{r as t};
