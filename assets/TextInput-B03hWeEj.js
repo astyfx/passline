@@ -1,1 +1,0 @@
-import{Bt as e,Mt as t,Rt as n}from"./index-DULx_yif.js";import{t as r}from"./InputBase-BrChQgsp.js";var i=e(),a=t(e=>{let t=n([`Input`,`InputWrapper`,`TextInput`],null,e);return i.jsx(r,{component:`input`,...t,__staticSelector:`TextInput`})});a.classes=r.classes,a.displayName=`@mantine/core/TextInput`;export{a as t};

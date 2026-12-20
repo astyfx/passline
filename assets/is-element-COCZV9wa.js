@@ -1,1 +1,0 @@
-import{mn as e,vn as t}from"./index-DULx_yif.js";var n=t(e(),1);function r(e){return Array.isArray(e)||e===null?!1:typeof e==`object`&&e.type!==n.Fragment}export{r as t};
