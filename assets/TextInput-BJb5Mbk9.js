@@ -1,1 +1,0 @@
-import{Ct as e,jt as t,kt as n}from"./index-BAhRQjT7.js";import{t as r}from"./InputBase--BPMITCX.js";var i=t(),a=e(e=>{let t=n([`Input`,`InputWrapper`,`TextInput`],null,e);return i.jsx(r,{component:`input`,...t,__staticSelector:`TextInput`})});a.classes=r.classes,a.displayName=`@mantine/core/TextInput`;export{a as t};
