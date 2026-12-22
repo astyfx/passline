@@ -1,0 +1,1 @@
+import{Hn as e,Rn as t}from"./index-kvKd3jPm.js";var n=e(t(),1);function r(e){return Array.isArray(e)||e===null?!1:typeof e==`object`&&e.type!==n.Fragment}export{r as t};
